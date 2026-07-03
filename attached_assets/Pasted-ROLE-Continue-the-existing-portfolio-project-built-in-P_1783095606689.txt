@@ -1,0 +1,795 @@
+ROLE
+
+Continue the existing portfolio project built in Phase 1.
+
+Do not redesign or replace the existing UI. Extend it while preserving the design system, colors, typography, spacing, animations, responsiveness, and code architecture.
+
+This phase should focus on making the portfolio feel like a premium engineering showcase instead of a simple portfolio.
+
+PRIMARY GOAL
+
+Build the following sections:
+
+Premium Project Showcase
+Interactive Project Detail Pages
+Architecture Viewer
+Image Gallery
+Achievements
+Certificates
+Recruiter Dashboard
+Resume Timeline
+GitHub Analytics
+Visitor Analytics Placeholder
+Resume Download Experience
+
+Use the same premium design language established in Phase 1.
+
+PROJECTS SECTION
+
+This should become the centerpiece of the portfolio.
+
+Do NOT use simple cards.
+
+Each project should open into a beautiful project page (modal or dedicated route) with smooth animations.
+
+Each project page should include:
+
+Hero Banner
+Project Overview
+Problem Statement
+Solution
+My Contributions
+Technology Stack
+Architecture
+Workflow
+Performance
+Challenges
+Future Improvements
+GitHub Repository
+Live Demo Status
+Image Gallery
+FEATURED PROJECT
+Context-Aware Neural Recommendation Engine
+
+This should receive the most attention.
+
+Create a premium hero section with:
+
+Title
+
+Context-Aware Neural Recommendation Engine
+
+Subtitle
+
+Production-grade hybrid recommendation system combining Collaborative Filtering and Neural Two-Tower Retrieval.
+
+Status Badge
+
+Production Project
+
+Buttons
+
+View GitHub
+
+Architecture
+
+Screenshots
+
+Live Demo
+
+Coming Soon
+
+PROJECT INFORMATION
+
+Problem
+
+Customers receive generic recommendations.
+
+Need personalized recommendations at scale.
+
+Solution
+
+Hybrid Recommendation Engine
+
+Collaborative Filtering
+
+TensorFlow Two-Tower
+
+FAISS Retrieval
+
+Redis Cache
+
+FastAPI APIs
+
+Apache Airflow Retraining
+
+MY CONTRIBUTIONS
+
+Backend Development
+
+FastAPI REST APIs
+
+Redis Integration
+
+Analytics APIs
+
+Explainability Endpoint
+
+Docker Integration
+
+Apache Airflow
+
+Recommendation Pipeline
+
+API Optimization
+
+Cold Start Handling
+
+Caching
+
+Stress Testing
+
+PERFORMANCE METRICS
+
+Create animated statistic cards.
+
+Display
+
+317K+
+
+Customers
+
+61K+
+
+Products
+
+500K+
+
+Transactions
+
+150×
+
+Cache Speedup
+
+5+
+
+REST APIs
+
+0
+
+Errors During Stress Testing
+
+Cards should animate when visible.
+
+Hover interaction.
+
+Glow effect.
+
+TECHNOLOGY STACK
+
+Beautiful interactive grid.
+
+Python
+
+FastAPI
+
+Redis
+
+TensorFlow
+
+Scikit-learn
+
+FAISS
+
+Docker
+
+Apache Airflow
+
+Pandas
+
+NumPy
+
+Streamlit
+
+Each technology card should have
+
+Icon
+
+Hover animation
+
+Glow
+
+Short description
+
+ARCHITECTURE VIEWER
+
+This is one of the most important features.
+
+Display the architecture diagram prominently.
+
+Requirements
+
+Zoom
+
+Pan
+
+Fullscreen
+
+Download
+
+Animated reveal
+
+Caption
+
+Explanation below the diagram.
+
+Add a button:
+
+Open Full Architecture
+
+INTERACTIVE PIPELINE
+
+Build an animated vertical flow.
+
+User
+
+↓
+
+FastAPI Backend
+
+↓
+
+Hybrid Recommendation Engine
+
+↓
+
+Collaborative Filtering
+
+↓
+
+Neural Two-Tower Model
+
+↓
+
+FAISS Retrieval
+
+↓
+
+Redis Cache
+
+↓
+
+Recommendation Response
+
+Each node should be clickable.
+
+When clicked,
+
+show
+
+Description
+
+Technology
+
+Purpose
+
+Benefits
+
+API SECTION
+
+Create beautiful API cards.
+
+Display
+
+GET /recommend
+
+GET /why-recommended
+
+GET /analytics
+
+POST /retrain-model
+
+GET /health
+
+Each card
+
+Description
+
+Purpose
+
+Endpoint
+
+Animation
+
+PERFORMANCE SECTION
+
+Timeline
+
+First Request
+
+376ms
+
+Second Request
+
+2.5ms
+
+150×
+
+Speed Improvement
+
+Visual comparison chart.
+
+Animated bars.
+
+IMAGE GALLERY
+
+Create beautiful gallery.
+
+Support
+
+Fullscreen
+
+Keyboard navigation
+
+Lightbox
+
+Image captions
+
+Lazy loading
+
+Grid layout
+
+Include placeholders for
+
+Architecture
+
+Swagger
+
+Dashboard
+
+Analytics
+
+Docker
+
+Stress Test
+
+Recommendation Output
+
+LIVE DEMO
+
+Display
+
+Status
+
+Coming Soon
+
+Reason
+
+Deployment planned after final optimization.
+
+GitHub available.
+
+SECOND PROJECT
+SentimentLens
+
+Create a dedicated project page.
+
+Sections
+
+Hero
+
+Overview
+
+Problem
+
+Solution
+
+Technology
+
+Features
+
+Dashboard
+
+Models Used
+
+Results
+
+GitHub
+
+Live Demo
+
+Coming Soon
+
+FEATURES
+
+RoBERTa Sentiment
+
+Emotion Detection
+
+Aspect Analysis
+
+Forecasting
+
+Dashboard
+
+Tweet Explorer
+
+Word Clouds
+
+Charts
+
+Forecast
+
+TECHNOLOGY
+
+Python
+
+Transformers
+
+HuggingFace
+
+Streamlit
+
+Plotly
+
+Prophet
+
+spaCy
+
+NLTK
+
+Pandas
+
+THIRD PROJECT
+Hand Gesture Recognition
+
+Hero
+
+Overview
+
+CNN Architecture
+
+Dataset
+
+Training
+
+Accuracy
+
+Prediction
+
+Gallery
+
+GitHub
+
+Future Improvements
+
+ACHIEVEMENTS SECTION
+
+Create beautiful timeline.
+
+Include
+
+Core Organizer
+
+Jignaasa
+
+Managed logistics and guest hospitality during Vijayawada Utsav.
+
+Core Commander
+
+State Youth Festival
+
+Led a 10-member event management team.
+
+HackFusion 2K26
+
+Hackathon Participant
+
+TechXcelerate Hackathon
+
+Hackathon Participant
+
+Generative AI Mastermind
+
+Completed Masterclass
+
+Use animated timeline.
+
+Glass cards.
+
+Icons.
+
+CERTIFICATES SECTION
+
+Create premium certificate gallery.
+
+Categories
+
+Internships
+
+Courses
+
+Hackathons
+
+Professional
+
+Display
+
+SkillCraft Technology Internship
+
+Infosys Springboard
+
+Google AI Cloud Data Analytics
+
+NPTEL Industry 4.0 & IIoT
+
+HackFusion
+
+TechXcelerate
+
+Generative AI Mastermind
+
+Each certificate card
+
+Preview
+
+Fullscreen
+
+Zoom
+
+Download
+
+Description
+
+Issue Date
+
+Provider
+
+Search and Filter support.
+
+GITHUB SECTION
+
+Use GitHub API.
+
+GitHub Username
+
+karthiktunuguntla
+
+Display
+
+Pinned Repositories
+
+Contribution Graph
+
+Repository Count
+
+Followers
+
+Following
+
+Top Languages
+
+Commit Activity
+
+Stars
+
+Contribution Heatmap
+
+Recent Activity
+
+Repository Cards
+
+Language Distribution Chart
+
+Everything should animate.
+
+RECRUITER DASHBOARD
+
+Create a premium "Hire Me" section.
+
+Display
+
+Availability
+
+Open to Internship
+
+Open to Full-Time
+
+Resume Download
+
+GitHub
+
+LinkedIn
+
+Email
+
+Location
+
+Key Skills
+
+Top Projects
+
+Education
+
+Experience
+
+Quick Contact
+
+Modern dashboard layout.
+
+RESUME TIMELINE
+
+Interactive vertical timeline.
+
+2023
+
+Started B.Tech AI & ML
+
+↓
+
+2025
+
+SkillCraft Internship
+
+↓
+
+Recommendation System
+
+↓
+
+2026
+
+Zaalima Internship
+
+↓
+
+SentimentLens
+
+↓
+
+Current
+
+Animated.
+
+VISITOR ANALYTICS
+
+Prepare section for
+
+Google Analytics
+
+Vercel Analytics
+
+Display placeholder cards
+
+Visitors
+
+Countries
+
+Page Views
+
+Average Time
+
+Returning Visitors
+
+Mark as
+
+Coming in Production
+
+BLOG PLACEHOLDER
+
+Create elegant section.
+
+Display
+
+Technical Blogs
+
+Machine Learning
+
+Data Science
+
+FastAPI
+
+AI
+
+NLP
+
+Recommendation Systems
+
+No content yet.
+
+Show
+
+Coming Soon.
+
+DOWNLOAD EXPERIENCE
+
+Resume download button should
+
+Animate
+
+Glow
+
+Display toast
+
+Downloading Resume...
+
+Use modern interactions.
+
+RESPONSIVENESS
+
+Desktop
+
+Tablet
+
+Mobile
+
+Everything should remain beautiful.
+
+ANIMATIONS
+
+Use Framer Motion.
+
+Project cards
+
+Scroll reveal
+
+Counters
+
+Gallery
+
+Timeline
+
+API Cards
+
+Architecture
+
+Statistics
+
+Hover
+
+Page transitions
+
+Everything elegant.
+
+PERFORMANCE
+
+Lazy load project images.
+
+Optimize animations.
+
+Use reusable components.
+
+No unnecessary JavaScript.
+
+Keep Lighthouse score above 95.
+
+CODE QUALITY
+
+Create reusable components for
+
+Project Layout
+
+Metric Card
+
+Gallery
+
+Timeline
+
+Certificate Card
+
+GitHub Card
+
+Architecture Viewer
+
+API Card
+
+Statistic Card
+
+Do not duplicate code.
+
+FINAL REQUIREMENTS
+Do not change the Phase 1 design language.
+Ensure all new sections feel cohesive.
+Use placeholders where screenshots are not yet available.
+Make every project look like a professional engineering case study.
+Prepare the application for Phase 3, where AI features, Three.js enhancements, terminal mode, SEO refinements, and production optimization will be added.
