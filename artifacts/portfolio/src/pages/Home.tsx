@@ -1,5 +1,5 @@
 import { motion, useScroll, useSpring } from "framer-motion";
-import { ParticleBackground } from "@/components/background/ParticleBackground";
+import { NeuralBackground } from "@/components/background/NeuralBackground";
 import { Navbar } from "@/components/layout/Navbar";
 import { Hero } from "@/components/sections/Hero";
 import { About } from "@/components/sections/About";
@@ -16,6 +16,10 @@ import { ResumeTimeline } from "@/components/sections/ResumeTimeline";
 import { VisitorAnalytics } from "@/components/sections/VisitorAnalytics";
 import { Contact } from "@/components/sections/Contact";
 import { Footer } from "@/components/sections/Footer";
+import { AIAssistant } from "@/components/ai/AIAssistant";
+import { Terminal } from "@/components/terminal/Terminal";
+import { SettingsDrawer } from "@/components/ui/SettingsDrawer";
+import { GlobalSearch } from "@/components/ui/GlobalSearch";
 
 export default function Home() {
   const { scrollYProgress } = useScroll();
@@ -33,9 +37,18 @@ export default function Home() {
         style={{ scaleX }}
       />
 
-      <ParticleBackground />
+      {/* Neural Network Background */}
+      <NeuralBackground />
+
       <Navbar />
 
+      {/* Floating UI */}
+      <GlobalSearch />
+      <SettingsDrawer />
+      <AIAssistant />
+      <Terminal />
+
+      {/* Page Sections */}
       <Hero />
       <About />
       <Skills />
@@ -50,7 +63,6 @@ export default function Home() {
       <ResumeTimeline />
       <VisitorAnalytics />
       <Contact />
-
       <Footer />
     </main>
   );

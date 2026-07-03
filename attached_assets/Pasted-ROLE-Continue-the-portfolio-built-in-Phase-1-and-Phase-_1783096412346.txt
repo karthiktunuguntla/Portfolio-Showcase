@@ -1,0 +1,433 @@
+ROLE
+
+Continue the portfolio built in Phase 1 and Phase 2.
+
+Do NOT redesign the website.
+
+Do NOT change typography, colors, spacing, or existing UI components.
+
+Your task is to transform the existing portfolio into a production-quality, award-worthy AI engineering portfolio.
+
+The final website should feel like a premium software product that could be featured on Awwwards, CSS Design Awards, or Framer Showcase, while remaining fast, accessible, and practical for recruiters.
+
+PRIMARY GOAL
+
+Implement the following:
+
+AI Assistant
+Terminal Mode
+Advanced Three.js Background
+Recruiter Experience
+Visitor Analytics
+SEO
+Accessibility
+Performance Optimization
+Deployment Preparation
+Production Polish
+Final UI/UX Improvements
+
+Everything must integrate seamlessly with the existing design system.
+
+AI ASSISTANT
+
+Create a premium AI chatbot.
+
+Do NOT call external AI APIs.
+
+Instead, create a local knowledge base (JSON/Markdown) containing:
+
+About Me
+Skills
+Education
+Experience
+Projects
+Achievements
+Certifications
+Contact Information
+
+The chatbot should answer naturally to questions such as:
+
+Tell me about Karthik.
+What technologies does he know?
+Explain the Recommendation System.
+Explain SentimentLens.
+What internships has he completed?
+Show education.
+Show certifications.
+Why should I hire him?
+What backend technologies has he worked with?
+What machine learning experience does he have?
+How can I contact him?
+
+Features:
+
+Typing animation
+Suggested questions
+Chat history
+Scrollable conversation
+Clear chat button
+Responsive layout
+Beautiful glassmorphism interface
+TERMINAL MODE
+
+Create a developer terminal.
+
+Design inspiration:
+
+Linux terminal
+Warp
+Hyper
+
+Commands:
+
+help
+whoami
+about
+skills
+projects
+experience
+education
+certificates
+resume
+github
+linkedin
+contact
+clear
+
+Typing should animate.
+
+Display realistic terminal output.
+
+Support command history with arrow keys if feasible.
+
+THREE.JS BACKGROUND
+
+Replace the Phase 1 lightweight background with a more immersive but performant Three.js experience.
+
+Requirements:
+
+Neural network visualization
+Floating particles
+Connected nodes
+Subtle motion
+Mouse interaction
+Low CPU usage
+Mobile-friendly fallback
+
+The animation should never distract from readability.
+
+RECRUITER EXPERIENCE
+
+Create a dedicated "Recruiter View".
+
+Include:
+
+Professional summary
+Key strengths
+Skills
+Resume download
+GitHub
+LinkedIn
+Contact
+Availability
+Featured projects
+Education
+Experience
+
+Add a "Why Hire Me?" section highlighting:
+
+Machine Learning
+Data Science
+Backend Development
+FastAPI
+TensorFlow
+Production AI Systems
+Continuous Learning
+SEARCH FEATURE
+
+Add a global search.
+
+Users should be able to search for:
+
+Projects
+Skills
+Experience
+Certificates
+Achievements
+
+Display matching results with smooth animations.
+
+VISITOR ANALYTICS
+
+Integrate:
+
+Vercel Analytics
+Google Analytics (placeholder)
+Privacy-friendly analytics support
+
+Display internal admin placeholder cards for:
+
+Visitors
+Countries
+Devices
+Most viewed projects
+SEO
+
+Implement comprehensive SEO.
+
+Include:
+
+Dynamic metadata
+OpenGraph
+Twitter Cards
+robots.txt
+sitemap.xml
+Structured Data (JSON-LD)
+Canonical URLs
+
+Create metadata for:
+
+Homepage
+Projects
+Resume
+Blog
+Contact
+
+Optimize titles and descriptions using your personal information and AI/ML keywords.
+
+ACCESSIBILITY
+
+Achieve WCAG AA compliance where practical.
+
+Requirements:
+
+Keyboard navigation
+Focus indicators
+ARIA labels
+Semantic HTML
+Alt text
+Color contrast
+Reduced motion preference
+Screen reader support
+PERFORMANCE
+
+Target Lighthouse scores:
+
+Performance: 95+
+Accessibility: 95+
+Best Practices: 95+
+SEO: 95+
+
+Optimize:
+
+Images
+Fonts
+Animations
+Code splitting
+Lazy loading
+Dynamic imports
+Bundle size
+
+Avoid unnecessary client-side rendering.
+
+MICRO-INTERACTIONS
+
+Polish every interaction.
+
+Examples:
+
+Magnetic buttons
+Smooth hover lifts
+Glow effects
+Animated underlines
+Card tilt
+Toast notifications
+Page transitions
+Smooth section reveals
+Scroll progress
+Button loading states
+
+Keep interactions subtle and premium.
+
+RESUME EXPERIENCE
+
+Enhance the resume functionality.
+
+Features:
+
+Download animation
+Preview modal
+"Last Updated" label
+Resume version badge
+PROJECT POLISH
+
+Improve project pages.
+
+Add:
+
+Sticky side navigation
+Scroll spy
+Table of contents
+Reading progress
+Share button
+Copy GitHub link
+Related technologies
+Future roadmap
+BLOG SYSTEM
+
+Create a Markdown-ready blog.
+
+Structure:
+
+content/
+  blog/
+
+Support:
+
+Markdown posts
+Tags
+Categories
+Reading time
+Table of contents
+Syntax highlighting
+Search
+Pagination
+
+Initially populate with placeholder posts related to AI, ML, and Data Science.
+
+CONTACT EXPERIENCE
+
+Integrate EmailJS (or prepare for it).
+
+Features:
+
+Validation
+Success animation
+Error handling
+Loading state
+Anti-spam placeholder
+Toast notifications
+SETTINGS
+
+Add a settings drawer.
+
+Include:
+
+Theme toggle
+Reduced motion toggle
+Particle density toggle
+Sound effects toggle (optional)
+Language placeholder
+404 PAGE
+
+Design a premium custom 404 page.
+
+Include:
+
+Friendly illustration or animation
+Button back to home
+Search bar
+Suggested links
+LOADING EXPERIENCE
+
+Create:
+
+Initial loading screen
+Section skeletons
+Smooth fade-out
+Logo animation
+
+No jarring transitions.
+
+CODE QUALITY
+
+Refactor where needed.
+
+Ensure:
+
+Reusable components
+Strict TypeScript
+Consistent naming
+No dead code
+Clear comments
+Organized folders
+DEPLOYMENT
+
+Prepare for deployment on Vercel.
+
+Provide:
+
+README.md
+Installation steps
+Environment variable examples
+Build instructions
+Deployment notes
+TESTING CHECKLIST
+
+Verify:
+
+Navigation
+Responsiveness
+Forms
+Resume download
+AI Assistant
+Terminal
+Search
+Project pages
+Performance
+SEO
+Accessibility
+
+Fix any discovered issues.
+
+FINAL POLISH
+
+Review the entire application as if it were being submitted for a design award.
+
+Improve:
+
+Spacing
+Typography
+Alignment
+Animation timing
+Visual hierarchy
+Consistency
+Empty states
+Hover states
+Mobile experience
+Desktop experience
+
+The portfolio should feel cohesive, elegant, and highly polished.
+
+FINAL DELIVERABLE
+
+Produce a production-ready portfolio that demonstrates:
+
+AI & Machine Learning expertise
+Backend engineering skills
+Professional presentation
+Excellent UI/UX
+Strong performance
+Accessibility
+Modern frontend architecture
+
+The result should help recruiters quickly understand who I am, what I have built, and why I would be a valuable addition to an AI/ML or Data Science team.
+
+FINAL SELF-REVIEW (MANDATORY)
+
+Before considering the project complete, perform a thorough self-review and improve any weak areas.
+
+Check:
+
+UI consistency
+Responsiveness
+Animation smoothness
+Accessibility
+Performance
+SEO
+Code organization
+Component reusability
+User experience
+Recruiter experience
+
+Do not stop after implementing the requested features. Refine the application until it feels polished, production-ready, and suitable for showcasing to recruiters.

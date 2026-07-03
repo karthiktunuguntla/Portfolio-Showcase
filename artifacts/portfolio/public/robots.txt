@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://karthiktunuguntla.replit.app/sitemap.xml

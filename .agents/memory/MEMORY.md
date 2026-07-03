@@ -1,0 +1,2 @@
+- [Portfolio Stack & Conventions](portfolio-conventions.md) — React+Vite+TS+Tailwind+Framer portfolio; never use SiLinkedin (use Linkedin from lucide-react instead)
+- [Phase 3 Architecture](portfolio-phase3.md) — AI assistant, Terminal, NeuralBackground, Settings, Search all wired; SettingsContext wraps App
