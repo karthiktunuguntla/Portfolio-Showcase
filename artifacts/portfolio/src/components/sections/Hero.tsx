@@ -75,27 +75,46 @@ export function Hero() {
             </a>
           </motion.div>
 
-          <motion.div 
-            className="flex flex-col sm:flex-row sm:items-center gap-4 text-muted text-sm"
+          <motion.div
+            className="flex flex-col gap-4 text-muted text-sm"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.5, delay: 0.6 }}
           >
-            <div className="flex items-center gap-4">
-              <a href="https://github.com/karthiktunuguntla" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">
-                <SiGithub className="w-5 h-5" />
-              </a>
-              <a href="https://www.linkedin.com/in/karthiktunuguntla/" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">
-                <Linkedin className="w-5 h-5" />
-              </a>
-              <a href="mailto:karthiktunuguntla000@gmail.com" className="hover:text-white transition-colors">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-              </a>
+            {/* Social + Location row */}
+            <div className="flex flex-col sm:flex-row sm:items-center gap-3">
+              <div className="flex items-center gap-4">
+                <a href="https://github.com/karthiktunuguntla" target="_blank" rel="noreferrer" className="hover:text-white transition-colors" aria-label="GitHub">
+                  <SiGithub className="w-5 h-5" />
+                </a>
+                <a href="https://www.linkedin.com/in/karthiktunuguntla/" target="_blank" rel="noreferrer" className="hover:text-white transition-colors" aria-label="LinkedIn">
+                  <Linkedin className="w-5 h-5" />
+                </a>
+                <a href="mailto:karthiktunuguntla000@gmail.com" className="hover:text-white transition-colors" aria-label="Email">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </a>
+              </div>
+              <div className="hidden sm:block w-1 h-1 rounded-full bg-border" />
+              <div className="flex items-center gap-2">
+                <MapPin className="w-4 h-4" />
+                <span>Vijayawada, India</span>
+              </div>
             </div>
-            <div className="hidden sm:block w-1 h-1 rounded-full bg-border" />
-            <div className="flex items-center gap-2">
-              <MapPin className="w-4 h-4" />
-              <span>Vijayawada, India</span>
+
+            {/* Recruiter at-a-glance metrics */}
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-2 pt-1">
+              {[
+                { value: "317K+", label: "Customers Served" },
+                { value: "2", label: "Internships" },
+                { value: "8.43", label: "CGPA" },
+                { value: "3", label: "ML Projects" },
+              ].map((m, i) => (
+                <div key={m.label} className="flex items-center gap-1.5">
+                  {i > 0 && <span className="text-white/10 text-xs mr-2">·</span>}
+                  <span className="text-white font-heading font-semibold text-sm">{m.value}</span>
+                  <span className="text-white/35 text-xs">{m.label}</span>
+                </div>
+              ))}
             </div>
           </motion.div>
         </AnimatedSection>

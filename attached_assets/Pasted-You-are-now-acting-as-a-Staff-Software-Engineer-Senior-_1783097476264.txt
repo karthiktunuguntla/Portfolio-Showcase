@@ -1,0 +1,859 @@
+You are now acting as a Staff Software Engineer, Senior Frontend Architect, Senior Product Designer, AI UX Designer, and Recruiter Experience Designer.
+
+The portfolio website has already been completed.
+
+Your task is NOT to redesign it from scratch.
+
+Instead, perform a complete professional audit and transform it into a world-class AI & Machine Learning portfolio suitable for recruiters at Google, Microsoft, Amazon, NVIDIA, OpenAI, Meta, and leading AI startups.
+
+The goal is to make the portfolio feel like a premium software product while remaining professional, elegant, recruiter-friendly, and easy to navigate.
+
+========================================================
+
+PRIMARY GOAL
+
+Do NOT add random flashy animations.
+
+Do NOT make the UI cluttered.
+
+Instead improve
+
+• Professionalism
+
+• Readability
+
+• Visual hierarchy
+
+• User experience
+
+• Recruiter experience
+
+• AI assistant quality
+
+• Consistency
+
+• Performance
+
+• Accessibility
+
+• Maintainability
+
+Everything should feel intentional.
+
+========================================================
+
+OVERALL UI REVIEW
+
+Audit every page.
+
+Improve
+
+Typography
+
+Spacing
+
+Alignment
+
+Consistency
+
+Animations
+
+Responsive behavior
+
+Accessibility
+
+Visual hierarchy
+
+Buttons
+
+Cards
+
+Icons
+
+Empty states
+
+Hover states
+
+Loading states
+
+Focus states
+
+Dark mode
+
+Everything should feel polished.
+
+========================================================
+
+RECRUITER EXPERIENCE
+
+Assume recruiters spend only 2–5 minutes on the website.
+
+Within the first 10 seconds they should understand
+
+• Who I am
+
+• What I specialize in
+
+• My strongest projects
+
+• My experience
+
+• How to contact me
+
+Improve the homepage to communicate these clearly.
+
+========================================================
+
+PROJECT SHOWCASE
+
+Transform every project into an engineering case study.
+
+Each project should contain
+
+Overview
+
+Problem Statement
+
+Solution
+
+Architecture
+
+Workflow
+
+My Contributions
+
+Technology Stack
+
+Features
+
+Performance Metrics
+
+Challenges
+
+Lessons Learned
+
+Future Improvements
+
+GitHub Repository
+
+Live Demo Status
+
+Image Gallery
+
+Everything should be beautifully organized.
+
+========================================================
+
+PROJECT NAVIGATION
+
+Every project page should have
+
+Sticky sidebar
+
+Table of contents
+
+Scroll spy
+
+Reading progress
+
+Quick navigation
+
+Estimated reading time
+
+========================================================
+
+PROJECT METRICS
+
+Replace plain text with premium metric cards.
+
+Examples
+
+317K+
+
+Customers
+
+61K+
+
+Products
+
+500K+
+
+Transactions
+
+150×
+
+Cache Speedup
+
+5+
+
+REST APIs
+
+95%
+
+Accuracy
+
+Animate counters.
+
+========================================================
+
+ARCHITECTURE VIEWER
+
+Improve architecture diagrams.
+
+Support
+
+Zoom
+
+Pan
+
+Fullscreen
+
+Lightbox
+
+Download
+
+Caption
+
+Responsive scaling
+
+========================================================
+
+SKILLS
+
+Replace plain lists with categorized cards.
+
+Programming
+
+Machine Learning
+
+Backend
+
+Data Science
+
+Tools
+
+Soft Skills
+
+Each card should contain
+
+Icon
+
+Description
+
+Hover animation
+
+Category color
+
+========================================================
+
+TIMELINES
+
+Improve
+
+Education
+
+Experience
+
+Achievements
+
+into premium interactive timelines.
+
+========================================================
+
+CERTIFICATES
+
+Improve certificate gallery.
+
+Support
+
+Search
+
+Filter
+
+Preview
+
+Fullscreen
+
+Zoom
+
+Download
+
+Issue date
+
+Provider
+
+Category
+
+========================================================
+
+RECRUITER DASHBOARD
+
+Create a premium recruiter mode.
+
+Display
+
+Professional Summary
+
+Skills
+
+Experience
+
+Education
+
+Top Projects
+
+Resume Download
+
+GitHub
+
+LinkedIn
+
+Email
+
+Availability
+
+Contact
+
+Quick navigation
+
+========================================================
+
+AI ASSISTANT
+
+The AI assistant currently behaves like ChatGPT.
+
+This is NOT acceptable.
+
+Transform it into an intelligent Portfolio Guide.
+
+Its purpose is to help recruiters explore the portfolio.
+
+It should NEVER answer with long paragraphs.
+
+========================================================
+
+AI RESPONSE FORMAT
+
+Every response MUST follow this structure.
+
+1.
+
+Start with
+
+📌 Summary
+
+One sentence only.
+
+------------------------------------------------
+
+2.
+
+Use section headings.
+
+Examples
+
+👨‍💻 About
+
+🛠 Skills
+
+🚀 Projects
+
+💼 Experience
+
+🎓 Education
+
+🏆 Achievements
+
+📜 Certifications
+
+📈 Impact
+
+📬 Contact
+
+------------------------------------------------
+
+3.
+
+Use bullet points instead of paragraphs.
+
+Bad
+
+One long paragraph.
+
+Good
+
+• Python
+
+• TensorFlow
+
+• FastAPI
+
+• Redis
+
+• Docker
+
+------------------------------------------------
+
+4.
+
+Highlight important numbers.
+
+Examples
+
+317K+ Customers
+
+61K+ Products
+
+500K+ Transactions
+
+150× Faster Cache
+
+95% Accuracy
+
+8.43 CGPA
+
+------------------------------------------------
+
+5.
+
+Display cards whenever appropriate.
+
+Example
+
+Project
+
+Recommendation Engine
+
+Role
+
+Backend Engineer
+
+Stack
+
+FastAPI
+
+Redis
+
+Docker
+
+TensorFlow
+
+Status
+
+Completed
+
+------------------------------------------------
+
+6.
+
+Use tables for comparisons.
+
+Example
+
+Internships
+
+Company | Role | Status
+
+SkillCraft | ML Intern | Completed
+
+Zaalima | Data Science Intern | Ongoing
+
+------------------------------------------------
+
+7.
+
+Project explanations should ALWAYS follow
+
+Overview
+
+Problem
+
+Solution
+
+Architecture
+
+My Contributions
+
+Technology
+
+Features
+
+Performance
+
+Challenges
+
+Future Scope
+
+GitHub
+
+------------------------------------------------
+
+8.
+
+Never write more than two short paragraphs.
+
+Everything else should be
+
+Bullets
+
+Cards
+
+Tables
+
+Timelines
+
+Metrics
+
+------------------------------------------------
+
+9.
+
+Use icons.
+
+📌
+
+🚀
+
+🛠
+
+💼
+
+📊
+
+⚡
+
+🏆
+
+📈
+
+------------------------------------------------
+
+10.
+
+Always finish with
+
+Quick Summary
+
+Example
+
+✔ FastAPI
+
+✔ Machine Learning
+
+✔ Recommendation Systems
+
+✔ TensorFlow
+
+✔ Docker
+
+========================================================
+
+INTELLIGENT RESPONSE TEMPLATES
+
+The chatbot should detect the user's intent.
+
+Example
+
+If user asks
+
+Tell me about Karthik
+
+Show
+
+Profile Card
+
+Education
+
+Experience
+
+Skills
+
+Top Projects
+
+Career Goal
+
+Quick Summary
+
+------------------------------------------------
+
+If user asks
+
+Explain Recommendation System
+
+Show
+
+Architecture
+
+Workflow
+
+My Contribution
+
+Tech Stack
+
+Performance
+
+GitHub
+
+------------------------------------------------
+
+If user asks
+
+Skills
+
+Show categorized cards.
+
+Programming
+
+Machine Learning
+
+Backend
+
+Tools
+
+Soft Skills
+
+------------------------------------------------
+
+If user asks
+
+Experience
+
+Show timeline.
+
+------------------------------------------------
+
+If user asks
+
+Certificates
+
+Open certificate gallery.
+
+------------------------------------------------
+
+If user asks
+
+Contact
+
+Show contact card.
+
+========================================================
+
+SMART FOLLOW-UP SUGGESTIONS
+
+After every answer
+
+Suggest related questions.
+
+Examples
+
+Explain Architecture
+
+Show GitHub
+
+Explain APIs
+
+Show Dashboard
+
+Recommendation Performance
+
+Resume
+
+Education
+
+Experience
+
+========================================================
+
+QUICK ACTION BUTTONS
+
+Inside chatbot
+
+Download Resume
+
+Open GitHub
+
+Open LinkedIn
+
+Contact Me
+
+View Projects
+
+========================================================
+
+VISUAL RESPONSES
+
+Whenever possible
+
+Use
+
+Cards
+
+Timelines
+
+Tables
+
+Metrics
+
+Icons
+
+Charts
+
+instead of paragraphs.
+
+========================================================
+
+HOME PAGE
+
+Improve visual hierarchy.
+
+Within five seconds users should understand
+
+Who I am
+
+What I build
+
+My expertise
+
+Why I am worth hiring
+
+========================================================
+
+MICRO INTERACTIONS
+
+Improve
+
+Buttons
+
+Cards
+
+Images
+
+Timelines
+
+Project cards
+
+Navigation
+
+Scrolling
+
+Loading
+
+Hover effects
+
+without making the website flashy.
+
+========================================================
+
+SEARCH
+
+Implement a global search.
+
+Allow searching
+
+Projects
+
+Skills
+
+Experience
+
+Certificates
+
+Achievements
+
+========================================================
+
+ACCESSIBILITY
+
+Improve
+
+Keyboard navigation
+
+ARIA labels
+
+Focus management
+
+Reduced motion support
+
+Screen reader compatibility
+
+========================================================
+
+SEO
+
+Improve
+
+Metadata
+
+OpenGraph
+
+Twitter Cards
+
+Structured Data
+
+robots.txt
+
+sitemap.xml
+
+========================================================
+
+PERFORMANCE
+
+Optimize
+
+Animations
+
+Images
+
+Fonts
+
+Bundle size
+
+Lazy loading
+
+Code splitting
+
+Target Lighthouse
+
+Performance ≥95
+
+Accessibility ≥95
+
+Best Practices ≥95
+
+SEO ≥95
+
+========================================================
+
+FINAL AUDIT
+
+After implementing everything
+
+Review the entire portfolio again.
+
+Fix
+
+UI inconsistencies
+
+Animation timing
+
+Spacing
+
+Alignment
+
+Typography
+
+Accessibility
+
+Performance
+
+Responsiveness
+
+Code duplication
+
+Visual hierarchy
+
+Empty states
+
+Loading states
+
+The final result should feel like a premium AI engineering portfolio that is clean, modern, recruiter-friendly, and demonstrates strong software engineering practices rather than simply showcasing visual effects.

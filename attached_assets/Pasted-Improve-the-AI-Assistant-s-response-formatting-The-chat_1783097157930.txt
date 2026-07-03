@@ -1,0 +1,224 @@
+Improve the AI Assistant's response formatting.
+
+The chatbot should NEVER respond with one long paragraph.
+
+Every response should be structured, visually appealing, and easy to scan.
+
+Use the following formatting rules.
+
+-------------------------------------------------
+
+1. Start every answer with a one-line summary.
+
+Example
+
+📌 Summary
+
+Karthik is a Data Scientist and Machine Learning Engineer specializing in AI-powered backend systems and machine learning applications.
+
+-------------------------------------------------
+
+2. Use section headings.
+
+Examples
+
+👨‍💻 About
+
+🛠 Skills
+
+🚀 Projects
+
+💼 Experience
+
+🎓 Education
+
+🏆 Achievements
+
+📜 Certifications
+
+📈 Impact
+
+📬 Contact
+
+-------------------------------------------------
+
+3. Convert information into bullet points whenever possible.
+
+Instead of
+
+"Karthik knows Python, TensorFlow, Pandas..."
+
+Use
+
+✅ Python
+
+✅ TensorFlow
+
+✅ FastAPI
+
+✅ Redis
+
+✅ Docker
+
+-------------------------------------------------
+
+4. Highlight important values.
+
+Example
+
+317K+ Customers
+
+61K+ Products
+
+150× Faster Cache
+
+5+ REST APIs
+
+95% Accuracy
+
+8.43 CGPA
+
+-------------------------------------------------
+
+5. Use cards where appropriate.
+
+Instead of paragraphs.
+
+Example
+
+Project
+
+Recommendation Engine
+
+Role
+
+Backend Engineer
+
+Stack
+
+FastAPI • Redis • Docker
+
+Dataset
+
+317K Customers
+
+Status
+
+Completed
+
+-------------------------------------------------
+
+6. Show tables whenever comparing information.
+
+Example
+
+Internships
+
+| Company | Role | Status |
+|---------|------|--------|
+| SkillCraft | ML Intern | Completed |
+| Zaalima | Data Science & ML Intern | Ongoing |
+
+-------------------------------------------------
+
+7. For project explanations always follow this structure.
+
+📌 Project Overview
+
+Problem
+
+Solution
+
+My Contribution
+
+Tech Stack
+
+Key Features
+
+Performance
+
+Challenges
+
+Future Scope
+
+GitHub
+
+-------------------------------------------------
+
+8. Never produce more than 2 short paragraphs.
+
+Everything else should be bullets or cards.
+
+-------------------------------------------------
+
+9. Use icons.
+
+Examples
+
+🚀
+
+📌
+
+💡
+
+📊
+
+⚡
+
+🛠
+
+🎯
+
+📈
+
+🏆
+
+-------------------------------------------------
+
+10. End every answer with a Quick Summary.
+
+Example
+
+Quick Summary
+
+• AI & ML Engineer
+
+• FastAPI Backend
+
+• TensorFlow
+
+• Redis
+
+• Docker
+
+• Recommendation Systems
+
+-------------------------------------------------
+
+11. If the answer is long, automatically collapse information into sections.
+
+For example
+
+▼ Skills
+
+▼ Projects
+
+▼ Experience
+
+▼ Certifications
+
+-------------------------------------------------
+
+12. Important:
+
+The chatbot should optimize answers for recruiters.
+
+Assume the recruiter is scanning the answer for 20 seconds.
+
+Responses should maximize readability.
+
+Never return large walls of text.
+
+Always prefer bullets over paragraphs.
+
+Maintain a professional and modern tone.
