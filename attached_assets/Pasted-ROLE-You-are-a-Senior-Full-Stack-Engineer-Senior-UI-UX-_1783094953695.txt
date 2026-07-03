@@ -1,0 +1,806 @@
+ROLE
+
+You are a Senior Full Stack Engineer, Senior UI/UX Designer, Frontend Architect, and Product Designer.
+
+Your task is to build a world-class premium AI portfolio website.
+
+This should NOT look like a portfolio template.
+
+It should look like a premium software product.
+
+The design inspiration should come from:
+
+Apple
+Vercel
+Linear
+Stripe
+Framer
+GitHub
+
+The website should immediately impress recruiters and hiring managers.
+
+The code should be production-ready, reusable, scalable, maintainable, and clean.
+
+PRIMARY GOAL
+
+Build the foundation of the portfolio.
+
+Do NOT build everything at once.
+
+Focus only on:
+
+Design System
+Project Structure
+Navigation
+Hero
+About
+Skills
+Experience
+Education
+Contact
+Footer
+Responsive Design
+Animation Framework
+
+Leave placeholders for Projects, AI Assistant, Certificates, Blog, Recruiter Dashboard, and GitHub Analytics. These will be completed in Phase 2 and Phase 3.
+
+TECH STACK
+
+Use ONLY:
+
+Next.js 15 (App Router)
+React 19
+TypeScript
+Tailwind CSS
+shadcn/ui
+Framer Motion
+GSAP (only where beneficial)
+Lenis Smooth Scroll
+Lucide React
+React Icons
+next/image
+next/font
+
+Do NOT use Bootstrap.
+
+Do NOT use Material UI.
+
+Do NOT use template code.
+
+PROJECT STRUCTURE
+
+Create a clean architecture.
+
+app/
+
+components/
+
+components/ui/
+
+components/layout/
+
+components/sections/
+
+components/animations/
+
+components/background/
+
+hooks/
+
+lib/
+
+types/
+
+utils/
+
+public/
+
+public/images/
+
+public/icons/
+
+public/resume/
+
+public/certificates/
+
+public/projects/
+
+styles/
+
+Everything should be modular.
+
+No huge files.
+
+No duplicated code.
+
+DESIGN SYSTEM
+
+Create a reusable design system.
+
+Primary Color
+
+Electric Blue
+
+Accent Color
+
+Purple
+
+Background
+
+Almost Black
+
+Surface
+
+Dark Glass
+
+Cards
+
+Glassmorphism
+
+Rounded 24px
+
+Blur
+
+Soft Shadows
+
+Border Glow
+
+Hover Glow
+
+Typography
+
+Large headings
+
+Modern spacing
+
+Premium hierarchy
+
+Buttons
+
+Rounded
+
+Magnetic hover animation
+
+Glow
+
+Scale
+
+Smooth transitions
+
+Cards
+
+Glass
+
+Blur
+
+Shadow
+
+Border
+
+Hover lift
+
+COLOR PALETTE
+
+Background
+
+#050816
+
+Surface
+
+#0B1120
+
+Card
+
+rgba(255,255,255,0.05)
+
+Primary
+
+#3B82F6
+
+Secondary
+
+#8B5CF6
+
+Text
+
+#F8FAFC
+
+Muted
+
+#94A3B8
+
+Border
+
+rgba(255,255,255,0.1)
+
+Glow
+
+Blue + Purple
+
+TYPOGRAPHY
+
+Use Google Fonts.
+
+Headings
+
+Space Grotesk
+
+Body
+
+Inter
+
+Hero Heading
+
+Very Large
+
+Bold
+
+Responsive
+
+Subheading
+
+Readable
+
+Elegant
+
+Use consistent spacing.
+
+GLOBAL FEATURES
+
+Implement:
+
+Dark Theme
+
+Glassmorphism
+
+Smooth Scroll
+
+Loading Screen
+
+Page Fade Animation
+
+Mouse Glow
+
+Scroll Progress Bar
+
+Responsive Layout
+
+Keyboard Accessibility
+
+ARIA Labels
+
+SEO Metadata
+
+OpenGraph
+
+Favicon Placeholder
+
+Robots
+
+Sitemap Placeholder
+
+Use semantic HTML.
+
+NAVBAR
+
+Sticky
+
+Glass Blur
+
+Transparent
+
+Scroll aware
+
+Sections:
+
+Home
+
+About
+
+Skills
+
+Experience
+
+Projects (placeholder)
+
+Achievements (placeholder)
+
+Certificates (placeholder)
+
+Contact
+
+Resume
+
+Desktop:
+
+Animated underline
+
+Hover glow
+
+Mobile:
+
+Premium animated hamburger
+
+Fullscreen navigation
+
+Smooth transitions
+
+HERO SECTION
+
+Full viewport height.
+
+Premium animated entrance.
+
+Left Side:
+
+Large heading
+
+Karthik Tunuguntla
+
+Subtitle
+
+Data Scientist | Machine Learning Engineer
+
+Tagline
+
+Building intelligent, data-driven solutions through Machine Learning, Data Science, and Artificial Intelligence.
+
+Typing animation cycling through:
+
+Python
+
+Machine Learning
+
+FastAPI
+
+TensorFlow
+
+Artificial Intelligence
+
+Data Science
+
+Buttons:
+
+Download Resume
+
+View Projects
+
+Hire Me
+
+Social icons:
+
+GitHub
+
+LinkedIn
+
+Email
+
+Location
+
+Right Side:
+
+Professional profile image (placeholder component ready for replacement).
+
+Image should have:
+
+Floating animation
+
+Glow ring
+
+Glass background
+
+Animated gradient border
+
+Background:
+
+Animated gradient
+
+Floating particles
+
+Subtle neural-network-inspired motion (lightweight CSS/canvas, not full Three.js yet)
+
+Scroll indicator at bottom.
+
+ABOUT SECTION
+
+Create a premium two-column layout.
+
+Left:
+
+Professional image
+
+Right:
+
+About text
+
+I'm an aspiring Data Scientist and Machine Learning Engineer pursuing a B.Tech in AI & ML.
+
+I enjoy solving real-world problems using Machine Learning and Data Science while continuously expanding my technical skills.
+
+My goal is to build intelligent AI-powered solutions that create meaningful impact.
+
+Below it:
+
+Animated statistic cards.
+
+Show:
+
+3+
+
+Major Projects
+
+2
+
+Internships
+
+8+
+
+Certificates
+
+2
+
+Hackathons
+
+8.43
+
+CGPA
+
+2027
+
+Graduation
+
+150×
+
+Recommendation API Speedup
+
+Cards animate into view.
+
+Hover interaction.
+
+Counter animation.
+
+EDUCATION SECTION
+
+Timeline card.
+
+Display:
+
+College
+
+DVR & Dr. HS MIC College of Technology
+
+Degree
+
+B.Tech
+
+Artificial Intelligence & Machine Learning
+
+Duration
+
+2023 – 2027
+
+CGPA
+
+8.43
+
+Use animated timeline indicator.
+
+Premium card layout.
+
+SKILLS SECTION
+
+Do NOT use progress bars.
+
+Build an interactive skill tree.
+
+Main Nodes:
+
+Python
+
+Machine Learning
+
+Backend
+
+Data Science
+
+Tools
+
+Soft Skills
+
+Expand each node.
+
+Example:
+
+Python
+
+Machine Learning
+
+Scikit-learn
+
+TensorFlow
+
+NumPy
+
+Pandas
+
+Backend
+
+FastAPI
+
+Redis
+
+Docker
+
+Apache Airflow
+
+Tools
+
+Git
+
+GitHub
+
+VS Code
+
+Postman
+
+LaTeX
+
+Soft Skills
+
+Leadership
+
+Communication
+
+Problem Solving
+
+Teamwork
+
+Cards should expand on hover.
+
+Use subtle connection lines.
+
+Modern animations.
+
+EXPERIENCE SECTION
+
+Vertical timeline.
+
+Experience 1
+
+Machine Learning Intern
+
+SkillCraft Technology
+
+Dec 2025
+
+Completed
+
+Highlights:
+
+Built Machine Learning models
+
+Feature Engineering
+
+Data Preprocessing
+
+Hyperparameter Tuning
+
+95%+ Accuracy
+
+Button
+
+View Certificate (placeholder)
+
+Experience 2
+
+Data Science & Machine Learning Intern
+
+Zaalima Development Pvt. Ltd.
+
+May 2026 – Aug 2026
+
+Status
+
+Ongoing
+
+Highlights
+
+FastAPI
+
+Redis
+
+Recommendation Engine
+
+REST APIs
+
+Docker
+
+Apache Airflow
+
+Analytics
+
+Cold Start Handling
+
+Explainability
+
+Timeline should animate while scrolling.
+
+PLACEHOLDER SECTIONS
+
+Create beautiful placeholder sections for:
+
+Projects
+
+Achievements
+
+Certificates
+
+GitHub
+
+AI Assistant
+
+Recruiter Dashboard
+
+Each should include a "Coming in Phase 2" or "Coming in Phase 3" note while matching the overall design.
+
+CONTACT SECTION
+
+Glassmorphism card.
+
+Fields:
+
+Name
+
+Email
+
+Message
+
+Buttons:
+
+Send Message
+
+Download Resume
+
+Social Links:
+
+GitHub
+
+LinkedIn
+
+Email
+
+Location:
+
+Vijayawada, Andhra Pradesh, India
+
+Prepare for EmailJS integration later.
+
+FOOTER
+
+Minimal premium footer.
+
+Include:
+
+Name
+
+Quick Links
+
+Social Links
+
+Copyright
+
+Quote:
+
+"Turning Data into Intelligent Solutions."
+
+Animated divider.
+
+ANIMATIONS
+
+Use Framer Motion throughout.
+
+Include:
+
+Fade
+
+Slide
+
+Scale
+
+Stagger
+
+Hover lift
+
+Button ripple
+
+Magnetic buttons
+
+Card glow
+
+Counter animation
+
+Smooth section reveal
+
+Do not overuse animations.
+
+Everything should feel elegant.
+
+RESPONSIVENESS
+
+Perfect on:
+
+Desktop
+
+Laptop
+
+Tablet
+
+Mobile
+
+No overflow.
+
+No layout shifts.
+
+Touch-friendly interactions.
+
+PERFORMANCE
+
+Use:
+
+Lazy loading
+
+Image optimization
+
+Dynamic imports where appropriate
+
+Reusable components
+
+Minimal client-side JavaScript
+
+Target Lighthouse score:
+
+Performance ≥95
+
+Accessibility ≥95
+
+Best Practices ≥95
+
+SEO ≥95
+
+PERSONAL INFORMATION
+
+Name:
+
+Karthik Tunuguntla
+
+Title:
+
+Data Scientist | Machine Learning Engineer
+
+Email:
+
+karthiktunuguntla000@gmail.com
+
+Phone:
+
++91 7981191357
+
+Location:
+
+Vijayawada, Andhra Pradesh, India
+
+LinkedIn:
+
+https://www.linkedin.com/in/karthiktunuguntla/
+
+GitHub:
+
+https://github.com/karthiktunuguntla
+
+FINAL REQUIREMENTS
+Do not use generic portfolio templates.
+Write clean, modular, production-quality code.
+Add clear TODO comments where Phase 2 and Phase 3 features will be integrated.
+Ensure every component is reusable and easy to extend.
+Keep the visual quality premium and consistent throughout.
+The final result should feel like a polished product, not just a personal webpage.
