@@ -18,6 +18,10 @@ router.post("/auth/login", (req, res) => {
   const { password } = req.body as { password?: string };
 
   const adminPassword = process.env.ADMIN_PASSWORD;
+
+  console.log("ADMIN_PASSWORD exists:", !!adminPassword);
+  console.log("ADMIN_PASSWORD value:", adminPassword);
+  console.log("Entered password:", password);
   if (!adminPassword) {
     req.log.error("ADMIN_PASSWORD environment variable not set");
     res.status(500).json({ error: "Server configuration error" });
