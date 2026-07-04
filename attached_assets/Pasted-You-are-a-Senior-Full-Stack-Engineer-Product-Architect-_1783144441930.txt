@@ -1,0 +1,599 @@
+You are a Senior Full Stack Engineer, Product Architect, and Security Engineer.
+
+I want to transform my portfolio into a professional portfolio management system.
+
+IMPORTANT
+
+Do NOT redesign my portfolio.
+
+Do NOT change the UI, colors, theme, animations, spacing, responsiveness, project pages, AI assistant, or existing premium design.
+
+Your task is to ADD a secure Portfolio CMS (Content Management System) that allows me to manage my portfolio without editing the source code.
+
+The CMS should feel like a professional admin dashboard.
+
+=========================================================
+
+PRIMARY GOAL
+
+I should never need to ask Replit to update certificates, projects, resume, profile photo, achievements, or experience again.
+
+Instead, I should log into an admin dashboard and update everything from there.
+
+=========================================================
+
+ADMIN LOGIN
+
+Create
+
+/admin
+
+The admin dashboard must be secure.
+
+Preferred authentication
+
+Google Authentication
+
+Only allow access to
+
+karthiktunuguntla000@gmail.com
+
+If Google Authentication is difficult to implement in the current stack,
+
+use a secure password login.
+
+The password should be stored securely using environment variables.
+
+Never hardcode credentials.
+
+Unauthenticated users should receive
+
+403 Unauthorized
+
+=========================================================
+
+ADMIN DASHBOARD
+
+Create a premium dashboard.
+
+The dashboard should match the design language of the portfolio.
+
+Dark theme
+
+Glassmorphism
+
+Premium cards
+
+Responsive
+
+Smooth animations
+
+Dashboard navigation
+
+Dashboard
+
+Profile
+
+Projects
+
+Certificates
+
+Experience
+
+Achievements
+
+Skills
+
+Resume
+
+Gallery
+
+AI Knowledge Base
+
+Settings
+
+=========================================================
+
+PROFILE MANAGEMENT
+
+Allow editing
+
+Name
+
+Professional Title
+
+Tagline
+
+About Me
+
+Email
+
+Phone
+
+Location
+
+LinkedIn
+
+GitHub
+
+Profile Photo
+
+Career Goal
+
+Everything should update automatically on the portfolio.
+
+=========================================================
+
+PROJECT MANAGEMENT
+
+Create a complete project management system.
+
+Allow
+
+Add Project
+
+Edit Project
+
+Delete Project
+
+Reorder Projects
+
+Every project should support
+
+Title
+
+Subtitle
+
+Overview
+
+Problem Statement
+
+Solution
+
+My Contributions
+
+Technology Stack
+
+Features
+
+Performance
+
+Challenges
+
+Future Improvements
+
+GitHub Link
+
+Demo Link
+
+Status
+
+Category
+
+Project Thumbnail
+
+Architecture Diagram
+
+Project Screenshots
+
+Project Gallery
+
+Uploading new screenshots should automatically update the project page.
+
+=========================================================
+
+CERTIFICATE MANAGEMENT
+
+This is very important.
+
+Create a certificate management system.
+
+Allow
+
+Add Certificate
+
+Edit Certificate
+
+Delete Certificate
+
+Upload Certificate
+
+Every certificate should include
+
+Title
+
+Issuer
+
+Issue Date
+
+Category
+
+Description
+
+Credential URL
+
+Image or PDF Upload
+
+The portfolio should automatically update after saving.
+
+No source code editing should ever be required.
+
+=========================================================
+
+EXPERIENCE MANAGEMENT
+
+Allow
+
+Add Internship
+
+Edit Internship
+
+Delete Internship
+
+Fields
+
+Company
+
+Role
+
+Duration
+
+Status
+
+Responsibilities
+
+Technologies Used
+
+Certificate
+
+Company Logo
+
+=========================================================
+
+ACHIEVEMENTS
+
+Allow
+
+Add Achievement
+
+Edit Achievement
+
+Delete Achievement
+
+Fields
+
+Title
+
+Description
+
+Date
+
+Image
+
+Category
+
+=========================================================
+
+SKILLS MANAGEMENT
+
+Allow editing
+
+Programming
+
+Machine Learning
+
+Backend
+
+Data Science
+
+Tools
+
+Soft Skills
+
+Allow
+
+Add Skill
+
+Remove Skill
+
+Edit Skill
+
+Reorder Skill
+
+The frontend should automatically update.
+
+=========================================================
+
+RESUME MANAGEMENT
+
+Allow
+
+Upload Resume
+
+Replace Resume
+
+Delete Resume
+
+Preview Resume
+
+The Download Resume button should always point to the newest uploaded resume.
+
+=========================================================
+
+GALLERY MANAGEMENT
+
+Allow uploading
+
+Project Images
+
+Architecture Images
+
+Profile Images
+
+Certificate Images
+
+Achievement Images
+
+Allow
+
+Replace
+
+Delete
+
+Reorder
+
+Crop thumbnails
+
+=========================================================
+
+AI KNOWLEDGE BASE
+
+The AI Assistant should not use hardcoded content.
+
+Instead,
+
+create an editable knowledge base.
+
+Allow editing
+
+Projects
+
+Skills
+
+Experience
+
+Achievements
+
+Education
+
+About Me
+
+Career Goals
+
+The chatbot should automatically use the latest information after changes are saved.
+
+=========================================================
+
+BLOG MANAGEMENT
+
+Prepare for future use.
+
+Allow
+
+Create Blog
+
+Edit Blog
+
+Delete Blog
+
+Draft
+
+Publish
+
+Markdown Support
+
+Image Upload
+
+Categories
+
+Tags
+
+Reading Time
+
+=========================================================
+
+SETTINGS
+
+Allow editing
+
+Website Title
+
+SEO Description
+
+OpenGraph Image
+
+Social Links
+
+Footer
+
+Theme Preferences
+
+=========================================================
+
+DATABASE
+
+Do NOT hardcode portfolio data.
+
+Store all content in a database.
+
+Preferred
+
+Supabase
+
+Alternative
+
+Firebase
+
+Alternative
+
+PostgreSQL
+
+Images should be stored in cloud storage.
+
+Do NOT keep portfolio content inside components.
+
+=========================================================
+
+AUTO UPDATE
+
+Whenever I
+
+Upload a certificate
+
+Upload a resume
+
+Change a project
+
+Upload an image
+
+Change skills
+
+Update experience
+
+The portfolio should automatically display the latest data.
+
+No code modifications should be required.
+
+=========================================================
+
+IMAGE UPLOADS
+
+Support
+
+PNG
+
+JPG
+
+JPEG
+
+WEBP
+
+PDF
+
+Generate optimized thumbnails.
+
+Lazy load images.
+
+=========================================================
+
+SEARCH INSIDE ADMIN
+
+Allow searching
+
+Projects
+
+Certificates
+
+Experience
+
+Achievements
+
+Skills
+
+=========================================================
+
+SECURITY
+
+Protect every admin route.
+
+Validate uploads.
+
+Prevent unauthorized access.
+
+Never expose secrets.
+
+Use environment variables.
+
+=========================================================
+
+RESPONSIVENESS
+
+Admin dashboard should work on
+
+Desktop
+
+Tablet
+
+Mobile
+
+=========================================================
+
+BACKUPS
+
+Provide
+
+Export Portfolio Data
+
+Import Portfolio Data
+
+Download JSON Backup
+
+Restore Backup
+
+This will let me migrate the portfolio later.
+
+=========================================================
+
+CODE QUALITY
+
+Create reusable components.
+
+Separate
+
+API
+
+Database
+
+UI
+
+Storage
+
+Authentication
+
+Follow production-grade architecture.
+
+=========================================================
+
+FINAL GOAL
+
+The portfolio should become a complete Portfolio CMS.
+
+After implementation,
+
+I should be able to
+
+✔ Upload a new certificate
+
+✔ Replace my resume
+
+✔ Change profile photo
+
+✔ Add a new internship
+
+✔ Add a new project
+
+✔ Upload project screenshots
+
+✔ Update skills
+
+✔ Update achievements
+
+✔ Update contact information
+
+✔ Update AI assistant knowledge
+
+without ever modifying the source code.
+
+The public portfolio should immediately reflect the latest content after I save changes in the admin dashboard.
+
+The admin panel should be secure, modern, production-ready, and match the premium quality of the portfolio.

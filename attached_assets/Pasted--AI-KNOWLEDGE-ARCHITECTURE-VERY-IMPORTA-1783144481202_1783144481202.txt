@@ -1,0 +1,371 @@
+=========================================================
+
+AI KNOWLEDGE ARCHITECTURE (VERY IMPORTANT)
+
+Do NOT allow the AI Assistant to read raw database records directly.
+
+Instead, implement the following architecture.
+
+Portfolio CMS
+        │
+        ▼
+Database
+(Projects, Skills, Certificates, Experience, Achievements, Education, Profile)
+        │
+        ▼
+Knowledge Generator
+        │
+        ▼
+AI Knowledge Base
+(JSON or Vector Store)
+        │
+        ▼
+AI Assistant
+
+The AI Assistant should ONLY use the generated knowledge base.
+
+Never expose raw database content.
+
+=========================================================
+
+KNOWLEDGE GENERATOR
+
+Create a background service called "Knowledge Generator".
+
+Whenever I update any content inside the Admin Dashboard, automatically regenerate the AI knowledge base.
+
+Examples
+
+If I upload a new certificate
+
+↓
+
+Update Certificates Table
+
+↓
+
+Regenerate AI Knowledge Base
+
+↓
+
+AI instantly knows about the new certificate.
+
+If I add a new project
+
+↓
+
+Update Projects Table
+
+↓
+
+Regenerate AI Knowledge Base
+
+↓
+
+AI immediately answers questions about that project.
+
+This process should happen automatically after every save.
+
+No manual refresh should be required.
+
+=========================================================
+
+AI KNOWLEDGE BASE
+
+Generate a structured knowledge base.
+
+Instead of raw database data, organize information into sections.
+
+Profile
+
+Education
+
+Experience
+
+Projects
+
+Skills
+
+Achievements
+
+Certificates
+
+Career Goals
+
+Contact Information
+
+Frequently Asked Questions
+
+Every section should be optimized for AI retrieval.
+
+=========================================================
+
+AI RESPONSE QUALITY
+
+The AI Assistant should NOT behave like ChatGPT.
+
+It should behave like an intelligent Portfolio Guide.
+
+Every answer should follow this structure.
+
+📌 Summary
+
+Main Information
+
+Bullet Points
+
+Tables (when useful)
+
+Timeline (if applicable)
+
+Related Projects
+
+Related Skills
+
+Quick Summary
+
+Never respond with large paragraphs.
+
+Never overwhelm recruiters.
+
+Always optimize responses for scanning in under 20 seconds.
+
+=========================================================
+
+AI CONTEXT
+
+When the recruiter asks
+
+Tell me about Karthik
+
+The AI should automatically gather
+
+Profile
+
+Education
+
+Experience
+
+Projects
+
+Skills
+
+Career Goal
+
+and generate a structured response.
+
+When asked
+
+Explain Recommendation Engine
+
+The AI should gather
+
+Project Overview
+
+Problem
+
+Architecture
+
+Workflow
+
+My Contribution
+
+Performance
+
+Tech Stack
+
+GitHub
+
+and answer in a structured format.
+
+=========================================================
+
+AI SUGGESTIONS
+
+After every answer, automatically display suggested follow-up questions.
+
+Example
+
+Related Questions
+
+• Explain Architecture
+
+• Show Project Screenshots
+
+• View GitHub
+
+• My Contributions
+
+• Show Resume
+
+• Explain APIs
+
+=========================================================
+
+AI ADMIN
+
+Inside the Admin Dashboard create a dedicated section.
+
+AI Knowledge Manager
+
+Allow me to
+
+Preview Knowledge Base
+
+Regenerate Knowledge
+
+Rebuild AI Index
+
+View Last Update Time
+
+View Number of Knowledge Entries
+
+View AI Status
+
+This should help me manage what the AI knows.
+
+=========================================================
+
+DATABASE DESIGN
+
+Use proper relational tables.
+
+Profile
+
+Projects
+
+Certificates
+
+Experience
+
+Achievements
+
+Skills
+
+Education
+
+Gallery
+
+Resume
+
+Settings
+
+Do NOT hardcode content inside React components.
+
+Everything should be editable from the Admin Dashboard.
+
+=========================================================
+
+MEDIA STORAGE
+
+All uploaded files should be stored securely.
+
+Support
+
+Profile Photos
+
+Project Images
+
+Architecture Images
+
+Certificate Images
+
+PDF Certificates
+
+Resume
+
+Automatically optimize images.
+
+Generate thumbnails.
+
+Support replacing media without breaking links.
+
+=========================================================
+
+VERSION HISTORY
+
+Track changes.
+
+Whenever I update content,
+
+store
+
+Date
+
+Time
+
+Changed Section
+
+Allow rollback to previous versions.
+
+Example
+
+Version History
+
+June 2026
+
+Added Google AI Certificate
+
+July 2026
+
+Updated Recommendation Engine
+
+August 2026
+
+Uploaded New Resume
+
+=========================================================
+
+AUTO BACKUP
+
+Automatically create backups.
+
+Allow
+
+Export Portfolio
+
+Export Database
+
+Import Portfolio
+
+Restore Previous Backup
+
+Download JSON Backup
+
+=========================================================
+
+FUTURE PROOF
+
+Design the CMS so I can continue using it after graduation.
+
+I should be able to add
+
+New Jobs
+
+Research Papers
+
+Publications
+
+Patents
+
+Awards
+
+Conferences
+
+Open Source Contributions
+
+Blog Posts
+
+without modifying the codebase.
+
+=========================================================
+
+FINAL OBJECTIVE
+
+Transform this portfolio into a long-term personal platform instead of a static website.
+
+After this implementation, I should never need to edit source code to update portfolio content.
+
+Everything should be manageable through the secure Admin Dashboard.
+
+The system should be scalable, maintainable, production-ready, secure, and easy to use for many years.
