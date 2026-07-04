@@ -31,7 +31,7 @@ export function Hero() {
             animate={{ opacity: 1 }}
             transition={{ duration: 0.5, delay: 0.3 }}
           >
-            Data Scientist | Machine Learning Engineer
+            Aspiring Data Scientist | Machine Learning Engineer
           </motion.h2>
 
           <motion.p 
@@ -104,10 +104,10 @@ export function Hero() {
             {/* Recruiter at-a-glance metrics */}
             <div className="flex flex-wrap items-center gap-x-4 gap-y-2 pt-1">
               {[
-                { value: "317K+", label: "Customers Served" },
                 { value: "2", label: "Internships" },
                 { value: "8.43", label: "CGPA" },
                 { value: "3", label: "ML Projects" },
+                { value: "8+", label: "Certificates" },
               ].map((m, i) => (
                 <div key={m.label} className="flex items-center gap-1.5">
                   {i > 0 && <span className="text-white/10 text-xs mr-2">·</span>}

@@ -1,0 +1,414 @@
+Perform a professional refinement of my portfolio.
+
+IMPORTANT:
+
+Do NOT redesign the website.
+
+Do NOT change the overall theme, colors, animations, layout, typography, glassmorphism, responsiveness, project showcase, recruiter dashboard, AI assistant functionality, architecture viewer, or premium UI.
+
+The website already has an excellent design.
+
+Your task is ONLY to improve authenticity, professionalism, recruiter experience, and remove misleading content.
+
+==========================================================
+
+0. UPDATE MY PROFESSIONAL TITLE
+
+Update my professional title everywhere across the portfolio.
+
+Current Title
+
+Data Scientist | Machine Learning Engineer
+
+Replace it with
+
+Aspiring Data Scientist | Machine Learning Engineer
+
+This title should be updated consistently in:
+
+• Hero Section
+• About Section
+• Recruiter Dashboard
+• AI Assistant
+• SEO Metadata
+• Open Graph Metadata
+• Resume Preview (if applicable)
+• Browser Title
+• Any other location where the title appears
+
+This title better represents my current career stage while remaining professional and recruiter-friendly.
+
+==========================================================
+
+1. REMOVE THE DEVELOPER TERMINAL
+
+Completely remove the Developer Terminal feature.
+
+Remove:
+
+• Terminal page
+
+• Terminal navigation
+
+• Terminal commands
+
+• Terminal button
+
+• Terminal related components
+
+• Terminal related code
+
+Remove unused files and dependencies.
+
+The website should not contain any terminal functionality.
+
+==========================================================
+
+2. REMOVE "317K+ CUSTOMERS SERVED"
+
+The landing page currently contains
+
+317K+
+Customers Served
+
+Remove this completely.
+
+This statistic represents the H&M dataset, not my personal achievement.
+
+Only display genuine personal statistics.
+
+==========================================================
+
+3. REMOVE "150× API SPEEDUP" FROM THE ABOUT SECTION
+
+Remove the card
+
+150×
+
+REC API SPEEDUP
+
+from the About section.
+
+This is NOT a personal achievement.
+
+It is a project performance metric.
+
+Do not replace it with another misleading statistic.
+
+Keep project metrics only inside the Recommendation System project page.
+
+==========================================================
+
+4. REMOVE ALL SKILL LEVELS
+
+The Technical Arsenal section currently uses
+
+Expert
+
+Advanced
+
+Proficient
+
+Familiar
+
+Remove ALL skill level labels.
+
+Do NOT estimate my expertise.
+
+Recruiters should not assume incorrect proficiency.
+
+==========================================================
+
+5. REDESIGN THE TECHNICAL ARSENAL
+
+Keep the section because it looks visually attractive.
+
+However redesign its contents.
+
+Instead of
+
+Python — Expert
+
+TensorFlow — Expert
+
+FastAPI — Expert
+
+Create a categorized technology showcase.
+
+Rename the section from
+
+Technical Arsenal
+
+to
+
+Technical Skills
+
+Organize the skills into categories.
+
+Programming
+
+• Python
+
+Machine Learning
+
+• Scikit-learn
+
+• TensorFlow
+
+• Pandas
+
+• NumPy
+
+Backend
+
+• FastAPI
+
+• REST APIs
+
+Data Science
+
+• Data Preprocessing
+
+• Feature Engineering
+
+• Data Visualization
+
+Tools
+
+• Git
+
+• GitHub
+
+• VS Code
+
+• Postman
+
+• LaTeX
+
+Soft Skills
+
+• Communication
+
+• Leadership
+
+• Problem Solving
+
+• Teamwork
+
+Display technologies as elegant chips, badges, or modern cards.
+
+Maintain the premium design.
+
+Maintain hover animations.
+
+Maintain glassmorphism.
+
+Maintain responsive layout.
+
+Do NOT use
+
+• Progress Bars
+
+• Percentages
+
+• Skill Ratings
+
+• Skill Levels
+
+The section should communicate
+
+"These are the technologies I work with."
+
+instead of
+
+"This is how good I am."
+
+==========================================================
+
+6. REMOVE PROJECT METRICS FROM THE SKILLS SECTION
+
+Remove metrics such as
+
+150× Speedup
+
+61K Vector Search
+
+500K Transactions
+
+5 Production APIs
+
+These are project metrics.
+
+They do not belong inside the Skills section.
+
+Keep them only inside the Recommendation System project page.
+
+==========================================================
+
+7. REMOVE THE SITE ANALYTICS SECTION
+
+Remove the complete Site Analytics section.
+
+Remove
+
+Visitors
+
+Countries
+
+Page Views
+
+Returning Visitors
+
+Average Time on Site
+
+Enabled in Production
+
+Analytics Placeholder
+
+Google Analytics Placeholder
+
+Vercel Analytics Placeholder
+
+This section currently provides no value and is not configured.
+
+Remove it completely.
+
+Do not leave empty space after removing it.
+
+==========================================================
+
+8. REMOVE THE SEARCH BAR
+
+Remove the search bar located in the top-right corner of the portfolio.
+
+It currently displays
+
+Search Portfolio
+
+or
+
+Search
+
+Remove
+
+• Search Input
+
+• Search Button
+
+• Keyboard Shortcut
+
+• Search Logic
+
+• Search Components
+
+• Search Icons
+
+• Unused Search Code
+
+The portfolio does not require a global search.
+
+Removing it will improve the clean and premium appearance.
+
+==========================================================
+
+9. KEEP EVERYTHING ELSE
+
+Do NOT change
+
+• Overall Design
+
+• Glassmorphism
+
+• Dark Theme
+
+• Animations
+
+• Hero Section
+
+• Projects
+
+• Architecture Viewer
+
+• Recruiter Dashboard
+
+• AI Assistant
+
+• Navigation
+
+• Footer
+
+• Certificates
+
+• Achievements
+
+• GitHub Section
+
+• Responsiveness
+
+• Typography
+
+• Color Palette
+
+• Spacing
+
+• Cards
+
+• Micro Interactions
+
+Everything should continue looking premium.
+
+==========================================================
+
+10. FINAL CONTENT AUDIT
+
+Review the entire portfolio.
+
+Ensure there are
+
+• No misleading statistics
+
+• No exaggerated skill levels
+
+• No fake expertise
+
+• No project metrics presented as personal achievements
+
+• No wording that overstates my current experience
+
+The portfolio should communicate
+
+Professional
+
+Honest
+
+Trustworthy
+
+Recruiter Friendly
+
+Modern
+
+Elegant
+
+Authentic
+
+==========================================================
+
+FINAL GOAL
+
+After these refinements, the portfolio should communicate
+
+• Honest representation of my skills
+
+• Strong AI & Machine Learning projects
+
+• Clean and premium UI
+
+• Excellent recruiter experience
+
+• Professional engineering mindset
+
+• Authentic presentation suitable for a student and aspiring AI professional
+
+without exaggerating my experience.
+
+The final portfolio should look polished, modern, trustworthy, and suitable for internship and entry-level AI/ML/Data Science opportunities while maintaining its premium design quality.

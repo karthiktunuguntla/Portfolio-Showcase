@@ -52,13 +52,9 @@ export function About() {
             <CounterCard target={2} label="Internships" />
             <CounterCard target={8} label="Certificates" suffix="+" />
             <CounterCard target={8.43} label="CGPA" decimals={2} />
-            <div className="col-span-2 md:col-span-4 grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+            <div className="col-span-2 md:col-span-4 grid grid-cols-2 gap-4 md:gap-6">
               <CounterCard target={2} label="Hackathons" />
               <CounterCard target={2027} label="Graduation" />
-              <div className="col-span-2 md:col-span-1 glass p-6 rounded-2xl flex flex-col items-center justify-center text-center group hover:glow-blue transition-all duration-300">
-                <span className="text-4xl font-heading font-bold text-white mb-2 tracking-tight group-hover:text-primary transition-colors">150×</span>
-                <span className="text-muted text-sm font-medium uppercase tracking-wider">Rec API Speedup</span>
-              </div>
             </div>
           </div>
         </AnimatedSection>

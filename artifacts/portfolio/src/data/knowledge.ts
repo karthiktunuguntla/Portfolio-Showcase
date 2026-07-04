@@ -25,7 +25,7 @@ const responses: Record<string, AIResponse> = {
         items: [
           { title: "About Karthik", sub: "Who he is and what he builds", tags: [], badge: "Start here" },
           { title: "Top Projects", sub: "Recommendation Engine, SentimentLens, CNN", tags: [], badge: "3 projects" },
-          { title: "Why Hire Him?", sub: "Skills, impact, availability", tags: [], badge: "Recruiters" },
+          { title: "Why Hire Him?", sub: "Skills, experience, availability", tags: [], badge: "Recruiters" },
         ],
       },
     ],
@@ -33,12 +33,12 @@ const responses: Record<string, AIResponse> = {
   },
 
   about: {
-    summary: "📌 Karthik Tunuguntla is a B.Tech AI & ML student building production-grade ML systems.",
+    summary: "📌 Karthik Tunuguntla is a B.Tech AI & ML student building real-world ML systems.",
     sections: [
       {
         type: "bullets", heading: "👨‍💻 Who He Is", emoji: "👨‍💻",
         items: [
-          "Data Scientist & Machine Learning Engineer",
+          "Aspiring Data Scientist & Machine Learning Engineer",
           "B.Tech AI & ML — DVR & Dr. HS MIC College (2023–2027)",
           "CGPA: 8.43 — Vijayawada, Andhra Pradesh, India",
           "Specializes in Recommendation Systems, NLP & FastAPI backends",
@@ -48,69 +48,60 @@ const responses: Record<string, AIResponse> = {
       {
         type: "metrics",
         items: [
-          { value: "317K+", label: "Customers Served" },
           { value: "8.43", label: "CGPA" },
           { value: "2", label: "Internships" },
           { value: "3", label: "ML Projects" },
+          { value: "8+", label: "Certificates" },
         ],
       },
       {
-        type: "pills", heading: "✔ Quick Summary",
-        items: ["Python", "FastAPI", "TensorFlow", "Redis", "Machine Learning", "NLP", "Docker"],
+        type: "pills", heading: "✔ Tech He Works With",
+        items: ["Python", "FastAPI", "TensorFlow", "Scikit-learn", "NLP", "Pandas", "NumPy"],
       },
     ],
     followUps: ["Show his projects", "Show his skills", "What's his experience?", "Why hire him?"],
   },
 
   skills: {
-    summary: "📌 Karthik's skills span ML/AI, Python, backend engineering, and data science.",
+    summary: "📌 Karthik works with ML/AI, Python, FastAPI, and data science tools.",
     sections: [
       {
         type: "bullets", heading: "💻 Programming", emoji: "💻",
-        items: ["Python (primary)", "SQL", "JavaScript", "TypeScript"],
+        items: ["Python (primary language)"],
       },
       {
-        type: "bullets", heading: "🧠 Machine Learning & AI", emoji: "🧠",
-        items: [
-          "TensorFlow — Two-Tower Neural Retrieval",
-          "Scikit-learn — Collaborative Filtering, feature engineering",
-          "HuggingFace Transformers — RoBERTa, NLP models",
-          "FAISS — vector similarity search",
-          "CNN — computer vision, hand gesture recognition",
-          "NLP — sentiment analysis, emotion detection, spaCy, NLTK",
-          "Prophet — time-series forecasting",
-        ],
+        type: "bullets", heading: "🧠 Machine Learning", emoji: "🧠",
+        items: ["Scikit-learn", "TensorFlow", "Pandas", "NumPy"],
       },
       {
-        type: "bullets", heading: "⚙️ Backend & Infrastructure", emoji: "⚙️",
-        items: [
-          "FastAPI — 5+ production REST APIs",
-          "Redis — caching (150× speedup achieved)",
-          "Docker — containerization",
-          "Apache Airflow — automated ML retraining pipelines",
-        ],
+        type: "bullets", heading: "⚙️ Backend", emoji: "⚙️",
+        items: ["FastAPI", "REST APIs"],
       },
       {
         type: "bullets", heading: "📊 Data Science", emoji: "📊",
-        items: ["Pandas, NumPy", "Plotly, Streamlit dashboards", "EDA, feature engineering", "Model explainability"],
+        items: ["Data Preprocessing", "Feature Engineering", "Data Visualization"],
       },
       {
-        type: "pills", heading: "✔ Top Skills",
-        items: ["Python", "TensorFlow", "FastAPI", "Redis", "FAISS", "Docker", "Scikit-learn", "Airflow"],
+        type: "bullets", heading: "🛠 Tools", emoji: "🛠",
+        items: ["Git", "GitHub", "VS Code", "Postman", "LaTeX"],
+      },
+      {
+        type: "pills", heading: "✔ Technologies He Works With",
+        items: ["Python", "TensorFlow", "FastAPI", "Scikit-learn", "Pandas", "NumPy"],
       },
     ],
     followUps: ["Show his projects", "What's his ML experience?", "Backend technologies?", "Why hire him?"],
   },
 
   projects: {
-    summary: "📌 Karthik has built 3 production-quality ML systems end-to-end.",
+    summary: "📌 Karthik has built 3 end-to-end ML systems as a student.",
     sections: [
       {
         type: "cards", heading: "🚀 Featured Projects",
         items: [
           {
             title: "Neural Recommendation Engine",
-            sub: "Hybrid CF + Two-Tower Neural Retrieval serving 317K+ customers",
+            sub: "Hybrid CF + Two-Tower Neural Retrieval with FastAPI backend",
             tags: ["FastAPI", "TensorFlow", "Redis", "FAISS", "Docker"],
             badge: "Production",
           },
@@ -138,31 +129,29 @@ const responses: Record<string, AIResponse> = {
       {
         type: "bullets", heading: "🧩 Problem → Solution", emoji: "🧩",
         items: [
-          "Problem: Generic, non-personalized recommendations for 317K+ customers",
+          "Built on the H&M dataset — 317K customers, 61K products, 500K transactions",
           "Solution: Hybrid engine — Collaborative Filtering + Neural Two-Tower + FAISS + Redis",
           "Cold-start handled with neural embeddings instead of pure CF",
-          "150× faster cached responses via Redis TTL strategy",
+          "Redis caching strategy reduced latency significantly",
         ],
       },
       {
         type: "metrics",
         items: [
-          { value: "317K+", label: "Customers" },
-          { value: "61K+", label: "Products" },
-          { value: "500K+", label: "Transactions" },
-          { value: "150×", label: "Cache Speedup" },
+          { value: "317K", label: "Dataset Customers" },
+          { value: "61K", label: "Dataset Products" },
+          { value: "500K", label: "Transactions" },
           { value: "5+", label: "REST APIs" },
-          { value: "0", label: "Stress-Test Errors" },
         ],
       },
       {
-        type: "bullets", heading: "🛠 My Contributions", emoji: "🛠",
+        type: "bullets", heading: "🛠 Karthik's Contributions", emoji: "🛠",
         items: [
           "Designed and built all 5 FastAPI REST endpoints",
-          "Integrated Redis caching layer (150× speedup)",
+          "Integrated Redis caching layer for performance",
           "Built Apache Airflow automated retraining pipeline",
           "Implemented explainability (/why-recommended) endpoint",
-          "Dockerized the entire service for production",
+          "Dockerized the entire service",
           "Designed cold-start fallback strategy",
         ],
       },
@@ -181,7 +170,7 @@ const responses: Record<string, AIResponse> = {
         items: ["Python", "FastAPI", "TensorFlow", "Scikit-learn", "FAISS", "Redis", "Docker", "Apache Airflow", "Pandas"],
       },
     ],
-    followUps: ["Show all projects", "What APIs were built?", "Performance metrics?", "GitHub?"],
+    followUps: ["Show all projects", "What APIs were built?", "GitHub?", "Why hire him?"],
   },
 
   sentimentlens: {
@@ -192,10 +181,10 @@ const responses: Record<string, AIResponse> = {
         items: [
           "RoBERTa sentiment classification (positive/negative/neutral)",
           "Emotion detection — joy, anger, fear, sadness",
-          "Aspect-based sentiment analysis (granular per topic)",
+          "Aspect-based sentiment analysis",
           "Time-series forecasting with Prophet",
           "Tweet explorer + interactive word clouds",
-          "Plotly interactive charts + Streamlit dashboard",
+          "Plotly charts + Streamlit dashboard",
         ],
       },
       {
@@ -205,7 +194,7 @@ const responses: Record<string, AIResponse> = {
           "spaCy + NLTK for text preprocessing",
           "Prophet for trend forecasting",
           "Streamlit for interactive UI",
-          "Plotly for charts and word cloud visualization",
+          "Plotly for charts and visualizations",
         ],
       },
       {
@@ -232,9 +221,9 @@ const responses: Record<string, AIResponse> = {
         items: [
           "Built FastAPI REST APIs for recommendation engine (Zaalima)",
           "Analytics + explainability endpoints (Zaalima)",
-          "Redis caching strategy — 150× speedup (Zaalima)",
-          "ML models with 95%+ accuracy (SkillCraft)",
-          "Feature engineering, hyperparameter tuning (SkillCraft)",
+          "Redis caching implementation (Zaalima)",
+          "ML model development with feature engineering (SkillCraft)",
+          "Hyperparameter tuning and model evaluation (SkillCraft)",
         ],
       },
     ],
@@ -259,7 +248,7 @@ const responses: Record<string, AIResponse> = {
         items: [
           { value: "8.43", label: "CGPA" },
           { value: "2027", label: "Graduation" },
-          { value: "4", label: "Years Program" },
+          { value: "4", label: "Year Program" },
         ],
       },
     ],
@@ -267,7 +256,7 @@ const responses: Record<string, AIResponse> = {
   },
 
   certificates: {
-    summary: "📌 Karthik holds 5 industry certifications in ML, Deep Learning, and Cloud.",
+    summary: "📌 Karthik holds multiple industry certifications in ML, Deep Learning, and Cloud.",
     sections: [
       {
         type: "bullets", heading: "📜 Certifications", emoji: "📜",
@@ -284,25 +273,25 @@ const responses: Record<string, AIResponse> = {
   },
 
   achievements: {
-    summary: "📌 Karthik's work has had measurable real-world impact at scale.",
+    summary: "📌 Karthik has built production-quality ML systems and maintained a strong academic record.",
     sections: [
-      {
-        type: "metrics",
-        items: [
-          { value: "317K+", label: "Customers Served" },
-          { value: "150×", label: "API Speedup" },
-          { value: "95%+", label: "Model Accuracy" },
-          { value: "8.43", label: "CGPA" },
-        ],
-      },
       {
         type: "bullets", heading: "🏆 Key Achievements", emoji: "🏆",
         items: [
-          "Built production recommendation engine serving 317K+ customers",
-          "Achieved 150× speed improvement with Redis caching strategy",
-          "ML models with 95%+ accuracy at SkillCraft internship",
+          "Built production-ready recommendation engine on H&M dataset (317K customers, 61K products)",
+          "Developed multi-model NLP dashboard with RoBERTa, Prophet, and Streamlit",
+          "Completed 2 internships in ML and Data Science",
           "Maintained 8.43 CGPA throughout B.Tech AI & ML",
           "Built 3 complete, end-to-end ML systems as a student",
+        ],
+      },
+      {
+        type: "metrics",
+        items: [
+          { value: "8.43", label: "CGPA" },
+          { value: "2", label: "Internships" },
+          { value: "3", label: "ML Projects" },
+          { value: "8+", label: "Certificates" },
         ],
       },
     ],
@@ -310,60 +299,51 @@ const responses: Record<string, AIResponse> = {
   },
 
   hire: {
-    summary: "📌 Karthik brings both ML theory and production engineering experience — rare for a student.",
+    summary: "📌 Karthik brings both ML theory and real internship experience — rare for a student.",
     sections: [
       {
         type: "bullets", heading: "🌟 Why Hire Karthik?", emoji: "🌟",
         items: [
-          "Built production-grade ML system — 317K+ customers, 500K+ transactions",
-          "Full-stack ML engineer: from model training to FastAPI deployment",
-          "Knows Redis caching, FAISS vector search, Docker, and Airflow pipelines",
-          "RoBERTa-level NLP + CNN computer vision experience",
-          "2 internships completed — already knows professional workflows",
-          "8.43 CGPA — strong theoretical foundation",
-          "Available now for internships and full-time roles",
+          "Built end-to-end ML systems — from model training to FastAPI deployment",
+          "Applied ML in 2 real internships — not just academic projects",
+          "Works with FastAPI, Redis, FAISS, Docker, and Airflow",
+          "NLP experience with RoBERTa + CNN computer vision",
+          "Strong academic record — 8.43 CGPA in AI & ML",
+          "Available now for internships and entry-level roles",
         ],
       },
       {
         type: "pills", heading: "✔ He Can Contribute Immediately With",
-        items: ["ML Engineering", "FastAPI Backends", "Recommendation Systems", "NLP", "Data Science", "Python", "Production AI"],
+        items: ["Machine Learning", "FastAPI Backends", "Recommendation Systems", "NLP", "Data Science", "Python"],
       },
     ],
     followUps: ["Download Resume", "How to contact him?", "Show projects", "View experience"],
   },
 
   contact: {
-    summary: "📌 Karthik is actively looking for internships and full-time roles.",
+    summary: "📌 Karthik is actively looking for internships and entry-level opportunities.",
     sections: [
       { type: "contact" },
       {
         type: "pills", heading: "✅ Open To",
-        items: ["Internship", "Full-Time", "ML Engineer", "Data Scientist", "Backend Engineer", "AI Engineer"],
+        items: ["Internship", "Entry-Level", "ML Engineer", "Data Scientist", "AI Engineer"],
       },
     ],
     followUps: ["Show resume", "View projects", "Why hire him?"],
   },
 
   backend: {
-    summary: "📌 Karthik has built production FastAPI backends with Redis, Docker, and Airflow.",
+    summary: "📌 Karthik has built FastAPI backends with Redis caching, Docker, and Airflow pipelines.",
     sections: [
       {
         type: "bullets", heading: "⚙️ Backend Engineering", emoji: "⚙️",
         items: [
-          "FastAPI — designed and built 5+ production REST endpoints",
-          "Redis caching — TTL-based strategy, 150× speedup",
+          "FastAPI — designed and built REST endpoints for a recommendation system",
+          "Redis caching — TTL-based strategy for performance optimization",
           "Docker — containerized ML services end-to-end",
           "Apache Airflow — automated model retraining pipelines",
-          "FAISS — vector similarity search at scale (61K+ items)",
+          "FAISS — vector similarity search",
           "Pydantic — request/response schema validation",
-        ],
-      },
-      {
-        type: "metrics",
-        items: [
-          { value: "5+", label: "REST APIs Built" },
-          { value: "150×", label: "Cache Speedup" },
-          { value: "61K+", label: "Products Indexed" },
         ],
       },
     ],
@@ -371,7 +351,7 @@ const responses: Record<string, AIResponse> = {
   },
 
   mlexperience: {
-    summary: "📌 Karthik has hands-on ML experience from neural networks to NLP to computer vision.",
+    summary: "📌 Karthik has applied ML across recommendation systems, NLP, and computer vision.",
     sections: [
       {
         type: "bullets", heading: "🧠 ML Experience", emoji: "🧠",
@@ -381,7 +361,7 @@ const responses: Record<string, AIResponse> = {
           "RoBERTa (HuggingFace) for sentiment classification",
           "CNN (TensorFlow) for real-time hand gesture recognition",
           "Prophet for time-series sentiment forecasting",
-          "Feature engineering + hyperparameter tuning (SkillCraft — 95%+ accuracy)",
+          "Feature engineering + hyperparameter tuning at SkillCraft internship",
         ],
       },
       {
@@ -399,7 +379,7 @@ const responses: Record<string, AIResponse> = {
         type: "bullets", heading: "💡 Try asking about", emoji: "💡",
         items: [
           "His projects — Recommendation Engine, SentimentLens, CNN",
-          "His skills — Python, TensorFlow, FastAPI, Redis, Docker",
+          "His skills — Python, TensorFlow, FastAPI, Scikit-learn",
           "His experience — 2 internships in ML & Data Science",
           "His education — B.Tech AI & ML, CGPA 8.43",
           "Why you should hire him",
@@ -426,7 +406,7 @@ export function matchQuery(query: string): AIResponse {
   if (/project|built|portfolio|showcase/i.test(q) && !/recommend|sentiment|gesture/i.test(q)) return responses.projects;
   if (/recommend|recommendation engine|two.tower|collaborative|faiss/i.test(q)) return responses.recommendation;
   if (/sentimentlens|sentiment lens|nlp dashboard|roberta|emotion/i.test(q)) return responses.sentimentlens;
-  if (/gesture|hand|cnn|computer vision|opencv/i.test(q)) return responses.sentimentlens; // reuse structure
+  if (/gesture|hand|cnn|computer vision|opencv/i.test(q)) return responses.sentimentlens;
   if (/internship|experience|work|job|company|skillcraft|zaalima/i.test(q)) return responses.experience;
   if (/education|college|degree|university|study|cgpa|gpa|grade|btech/i.test(q)) return responses.education;
   if (/certificate|certification|course|coursera|deeplearning|ibm|aws/i.test(q)) return responses.certificates;

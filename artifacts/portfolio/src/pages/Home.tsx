@@ -13,13 +13,10 @@ import { GitHub } from "@/components/sections/GitHub";
 import { RecruiterDashboard } from "@/components/sections/RecruiterDashboard";
 import { Blog } from "@/components/sections/Blog";
 import { ResumeTimeline } from "@/components/sections/ResumeTimeline";
-import { VisitorAnalytics } from "@/components/sections/VisitorAnalytics";
 import { Contact } from "@/components/sections/Contact";
 import { Footer } from "@/components/sections/Footer";
 import { AIAssistant } from "@/components/ai/AIAssistant";
-import { Terminal } from "@/components/terminal/Terminal";
 import { SettingsDrawer } from "@/components/ui/SettingsDrawer";
-import { GlobalSearch } from "@/components/ui/GlobalSearch";
 
 export default function Home() {
   const { scrollYProgress } = useScroll();
@@ -37,16 +34,12 @@ export default function Home() {
         style={{ scaleX }}
       />
 
-      {/* Neural Network Background */}
       <NeuralBackground />
-
       <Navbar />
 
       {/* Floating UI */}
-      <GlobalSearch />
       <SettingsDrawer />
       <AIAssistant />
-      <Terminal />
 
       {/* Page Sections */}
       <Hero />
@@ -61,7 +54,6 @@ export default function Home() {
       <RecruiterDashboard />
       <Blog />
       <ResumeTimeline />
-      <VisitorAnalytics />
       <Contact />
       <Footer />
     </main>
